@@ -1,0 +1,1 @@
+export function formatMoney(amountCents:number,currency:string){const v=amountCents/100;if(currency?.toUpperCase()==='GBP')return `£${v.toFixed(2)}`;return `${(currency||'').toUpperCase()} ${v.toFixed(2)}`.trim();}
